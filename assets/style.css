@@ -60,3 +60,6 @@ footer nav{display:flex;gap:16px;margin-top:6px}
 footer nav a{color:var(--muted)}
 @media (min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.home-hero img{height:360px}}
 @media (max-width:480px){.promise{grid-template-columns:1fr}.pillars{gap:6px}.home-hero h1{font-size:1.5rem}}
+/* --- Werbelinks (Affiliate) --- */
+.ad-note{font-size:.88rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-left:4px solid #c9a227;border-radius:8px;padding:8px 12px;margin:0 0 14px}
+.ad{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.02em;color:#6b5a1a;background:#f6efd6;border-radius:4px;padding:0 6px;margin-left:2px;vertical-align:1px}
